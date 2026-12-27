@@ -1,0 +1,9 @@
+/node_modules
+/build
+.env*
+.vercel
+.DS_Store
+npm-debug.log*
+
+.vercel
+.env*

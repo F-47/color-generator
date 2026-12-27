@@ -14,6 +14,7 @@ function App() {
     try {
       let colors = new Values(color).all(5);
       setList(colors);
+      setErr(false);
     } catch (error) {
       setErr(true);
     }
